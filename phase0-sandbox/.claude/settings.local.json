@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/pip list *)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(python3 -c \"import pymupdf4llm; print\\('pymupdf4llm ok'\\)\")",
+      "Bash(python3 -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(grep -nE '^\\\\*\\\\*[0-9]+\\\\*\\\\*$|^\\\\*\\\\*Chapter [0-9]+' /Users/anchitmishra/Projects/hybrid-rag-eval/backend/phase0-sandbox/Web_Development_with_Node_Express.md)"
+    ]
+  }
+}
